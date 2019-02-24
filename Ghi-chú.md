@@ -1,5 +1,4 @@
-1/ Removed 2 colum cus_joinging_status , cus_lawyer_hcm
-2/ date('d/m/Y', strtotime($pay['law_code_createdate']))
+1/ Hiện thị ngày theo định dạng ra ngoài: date('d/m/Y', strtotime($pay['law_code_createdate']))
 $('.datepicker-cmnd').datepicker({ format: 'dd/mm/yyyy' });
 .number_format($pay['amount'])
 
