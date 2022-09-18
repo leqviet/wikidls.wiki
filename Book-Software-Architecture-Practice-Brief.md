@@ -1,5 +1,6 @@
 What are these early design decisions embodied by software architecture? 
 Consider:
+
 ■ Will the system run on one processor or be distributed across multiple 
 processors?
 ■ Will the software be layered? If so, how many layers will there be? What 
