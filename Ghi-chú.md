@@ -5,7 +5,7 @@ $('.datepicker-cmnd').datepicker({ format: 'dd/mm/yyyy' });
 4/ sửa reset form tham khảo ở index/organization
 
    $dataContentMail=array(
-                        "mail_subject"=>"[Đoàn Luật Sư TP HCM] Thay đổi mật khẩu",
+                        "mail_subject"=>"Thay đổi mật khẩu",
                         "mail_content"=>"test code");
                     $customerData = $customer->getCustomerByUserId($arrInput['user_id']) ;
 
