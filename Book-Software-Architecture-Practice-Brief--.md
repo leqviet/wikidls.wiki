@@ -13,6 +13,8 @@ hardware?
 6. What operating system will we use?
 7. What communication protocol will we choose?
 
+Another book : 
+
 ![image](https://user-images.githubusercontent.com/7866857/191869621-e40c315b-737c-40f5-946e-516255e84e64.png)
 Figure 2-13. The dimensions of dynamic quantum coupling
 
