@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/36979840/how-to-ask-rabbitmq-to-retry-when-business-exception-occurs-in-spring-asynchrono
