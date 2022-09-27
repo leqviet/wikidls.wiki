@@ -23,4 +23,16 @@ Figure 2-13. The dimensions of dynamic quantum coupling
 
 ![sahp_0309](https://user-images.githubusercontent.com/7866857/192315541-05ec8ce7-d145-48d8-b8cf-c584be53bb39.png)
 
+Step to follow break the monolithic application to microservice
+1. identify the size component pattern
+2. gather domain component pattern
+3. flattern component pattern 
+4. determine component dependency pattern 
+5. create component domain pattern
+6. create domain service pattern
+
+
+![image](https://user-images.githubusercontent.com/7866857/192489716-2559162a-1dfb-40f1-b7ab-d0b4a489a821.png)
+
+
 
