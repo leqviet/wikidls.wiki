@@ -13,7 +13,8 @@ hardware?
 6. What operating system will we use?
 7. What communication protocol will we choose?
 
-Another book Software Architecture Hard Park : 
+Another book Software Architecture Hard Park :
+One distinguishing factor about the shared service technique is that the shared code must be in the form of composition, not inheritance. While there is a lot of debate about the use of composition over inheritance from a source code design standpoint (see the Thoughtworks article [“Composition vs. Inheritance: How to Choose”](https://oreil.ly/LMmZH) and Martin Fowler’s article [“Designed Inheritance”](https://oreil.ly/bW8CH)), architecturally composition versus inheritance matters when choosing a code-reuse technique, particularly with the shared services technique. 
 
 ![image](https://user-images.githubusercontent.com/7866857/191869621-e40c315b-737c-40f5-946e-516255e84e64.png)
 Figure 2-13. The dimensions of dynamic quantum coupling
