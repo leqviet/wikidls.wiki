@@ -1,3 +1,5 @@
+https://medium.com/educative/software-architecture-diagramming-and-patterns-7d38999e7a12
+
 What are these early design decisions embodied by software architecture? 
 Consider:
 
