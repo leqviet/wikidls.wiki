@@ -44,6 +44,12 @@ Figure 8-15. A service mesh is an operational link among services
 
 ![sahp_0815](https://user-images.githubusercontent.com/7866857/193732813-6d74783d-4732-4811-a277-60360a6527b3.png)
 
+![sahp_0901](https://user-images.githubusercontent.com/7866857/193948373-706222f6-1909-4d0e-b359-a2fb07a818b4.png)
+
+Figure 9-3. Common ownership uses a dedicated service owner
+![sahp_0903](https://user-images.githubusercontent.com/7866857/193948363-c68ccc7e-82f2-4a99-b0bb-090bba5cc8dd.png)
+
+
 
 
 
