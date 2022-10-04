@@ -38,6 +38,10 @@ Step to follow break the monolithic application to microservice
  The Hexagonal pattern separated domain logic from technical coupling
 ![sahp_0812](https://user-images.githubusercontent.com/7866857/193731432-66c86119-8158-43e8-a932-a8b7fd96c766.png)
 
+Figure 8-15. A service mesh is an operational link among services
+
+![sahp_0815](https://user-images.githubusercontent.com/7866857/193732813-6d74783d-4732-4811-a277-60360a6527b3.png)
+
 
 
 
