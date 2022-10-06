@@ -15,7 +15,7 @@ hardware?
 6. What operating system will we use?
 7. What communication protocol will we choose?
 
-Another book Software Architecture Hard Park :
+**Another book Software Architecture Hard Park :**
 One distinguishing factor about the shared service technique is that the shared code must be in the form of composition, not inheritance. While there is a lot of debate about the use of composition over inheritance from a source code design standpoint (see the Thoughtworks article [“Composition vs. Inheritance: How to Choose”](https://oreil.ly/LMmZH) and Martin Fowler’s article [“Designed Inheritance”](https://oreil.ly/bW8CH)), architecturally composition versus inheritance matters when choosing a code-reuse technique, particularly with the shared services technique. 
 
 ![image](https://user-images.githubusercontent.com/7866857/191869621-e40c315b-737c-40f5-946e-516255e84e64.png)
@@ -26,7 +26,7 @@ Figure 2-13. The dimensions of dynamic quantum coupling
 
 ![sahp_0309](https://user-images.githubusercontent.com/7866857/192315541-05ec8ce7-d145-48d8-b8cf-c584be53bb39.png)
 
-Step to follow break the monolithic application to microservice
+**Step to follow break the monolithic application to microservice**
 1. identify the size component pattern
 2. gather domain component pattern
 3. flattern component pattern 
@@ -49,7 +49,7 @@ Figure 8-15. A service mesh is an operational link among services
 Figure 9-3. Common ownership uses a dedicated service owner
 ![sahp_0903](https://user-images.githubusercontent.com/7866857/193948363-c68ccc7e-82f2-4a99-b0bb-090bba5cc8dd.png)
 
-Instead of ACID, distributed transactions support something called BASE. In chemistry, an acid substance and a base substance are exactly the opposite. The same is true with atomic and distributed transactions—ACID transactions are opposite of BASE transactions. BASE describes the properties of a distributed transaction: basic availability, soft state, and eventual consistency.
+Instead of ACID, **distributed transactions support something called BASE**. In chemistry, an acid substance and a base substance are exactly the opposite. The same is true with atomic and distributed transactions—ACID transactions are opposite of BASE transactions. BASE describes the properties of a distributed transaction: basic availability, soft state, and eventual consistency.
 
 Basic availability (the “BA” part of BASE) means that all of the services or systems in the distributed transaction are expected to be available to participate in the distributed transaction. While asynchronous communication can help decouple services and address availability issues associated with the distributed transaction participants, it unfortunately impacts how long it will take the data to become consistent for the atomic business transaction (see eventual consistency later in this section).
 
@@ -60,6 +60,21 @@ Eventual consistency (the E part of BASE) means that given enough time, all part
 The next section describes the three types of eventual consistency patterns and the corresponding trade-offs associated with each pattern.
 
 
+**Orchestrated Request-Based Pattern**
+![sahp_0918](https://user-images.githubusercontent.com/7866857/194208668-7e6cda59-1fbe-4112-9bfb-5698c524d1c4.png)
 
+Figure 9-18. A dedicated orchestration service takes on the role of an orchestrator for the distributed transaction
+
+Orchestrator Service must now decide what action to take while the customer is waiting for the request to be processed:
+
+Should the orchestrator send the request again to the Billing Payment Service for another try?
+
+Should the orchestrator perform a compensating transaction and have the Support Contract and Customer Profile Services reverse their update operations?
+
+Should the orchestrator respond to the customer that an error occurred and to wait a bit before trying again, while trying to repair the inconsistency?
+
+Should the orchestrator ignore the error in hopes that some other process will deal with the issue and respond to the customer that they have been successfully unsubscribed?
+
+**Event-Based Pattern**
 
 
