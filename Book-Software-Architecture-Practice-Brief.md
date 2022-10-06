@@ -61,6 +61,7 @@ The next section describes the three types of eventual consistency patterns and 
 
 
 **Orchestrated Request-Based Pattern**
+
 ![sahp_0918](https://user-images.githubusercontent.com/7866857/194208668-7e6cda59-1fbe-4112-9bfb-5698c524d1c4.png)
 
 Figure 9-18. A dedicated orchestration service takes on the role of an orchestrator for the distributed transaction
@@ -77,4 +78,10 @@ Should the orchestrator ignore the error in hopes that some other process will d
 
 **Event-Based Pattern**
 
+![sahp_0920](https://user-images.githubusercontent.com/7866857/194209640-90cd9b52-3f9b-46c8-a565-6a882fdc4fa4.png)
 
+Figure 9-20. The event-based pattern uses asynchronous publish-and-subscribe messaging or event streams to achieve eventual consistency
+
+For implementations using standard topic-based publish-and-subscribe messaging (such as ActiveMQ, RabbitMQ, AmazonMQ, and so on), services responding to the event must be set up as durable subscribers to ensure no messages are lost if the message broker or the service receiving the message fails. A durable subscriber is similar in concept to persistent queues in that the subscriber (in this case, the Support Contract Service and Billing Payment Service) does not need to be available at the time the message is published, and subscribers are guaranteed to receive the message once they become available. In the case of event streaming implementations, the message broker (such as Apache Kafka) must always persist the message and make sure it is available in the topic for a reasonable amount of time.
+
+![image](https://user-images.githubusercontent.com/7866857/194209812-24585c58-b95a-4058-8452-dc43e82d4679.png)
