@@ -9,8 +9,8 @@
 Cluster Architecture
 Create and configure pods
 - Replicate controller vs Replica set ( Scale only use on replica set?? is that right?)
-`kubectl create -f replicaset-definition.yml`
-`kubectl scale --replicas=6 replicaset {nameofreplica}`
+`kubectl create -f replicaset-definition.yml`\
+`kubectl scale --replicas=6 replicaset {nameofreplica}`\
 `kubectl delete replicaset  {nameofreplica} ` ---> delete all pods
 - Label and Selectors
 Pod
@@ -32,6 +32,38 @@ https://www.code4projects.net/kubernetes-services-cluster-ip-vs-nodeport-vs-load
 ( what ingress --> nodeport has ingress file??)
 
 Namespace
+-- when you define pod , you have key namespace: for each pod
+file namespace-dev.yml
+```
+apiVersion: v1
+kind: Namespace
+metadata: 
+    name:dev
+```
+```
+kubeclt create -f namespace-dev.yml
+kubeclt create namespace dev
+```
+
+Resource Quota for namespace
+compute-quota.yaml
+
+```
+appVersion: v1
+kind: ResourceQuota
+metadata:
+     name: compute-quota
+     namespace: dev
+spec:
+  hard:
+     pods: "10"
+     requests.cpu: "4"
+     requests.memory: 5Gi
+     limits.cpu: "10"
+     limits.memory: 10Gi
+```
+`kubectl create -f compute-quota.yaml`
+
 
 
 ## Logging Monitoring
@@ -41,9 +73,11 @@ Namespace
 ## Application Lifecycle Management (what is the different of recreate vs rolloutUpdate)
 _**1. Rolling Updates and Rollbacks in Developments**_
 
-`kubectl rollout status development/myapp-deployment`
-`kubectl rollout history development/myapp-deploy`
-`kubectl rollout undo deployment/myapp-deployment`
+```
+kubectl rollout status development/myapp-deployment
+kubectl rollout history development/myapp-deploy
+kubectl rollout undo deployment/myapp-deployment
+```
 
 `kubectl get replicasets `
 Replica Set
