@@ -180,9 +180,14 @@ What is the volumes ?? config secret with volume
 TLS Basics
 View Certificate Details
 Generate Certificates
+What are TLS Certificates?
+How does Kube use Certificates?
+How to generate them?
+How to configure them?
+How to view them?
+How to troubleshoot issues related to Certificates?
 
-
-
+## Networking
 
 -------------------------------------------------------
 Kube Controller Manager - kubectl get pod -n kube-system
