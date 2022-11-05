@@ -177,6 +177,11 @@ What is the volumes ?? config secret with volume
 4. Self-Healing Application
 
 ## Security
+TLS Basics
+View Certificate Details
+Generate Certificates
+
+
 
 
 -------------------------------------------------------
