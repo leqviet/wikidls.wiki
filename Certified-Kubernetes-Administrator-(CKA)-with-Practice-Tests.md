@@ -101,8 +101,83 @@ kubectl rollout undo deployment/myapp-development
 
 _**2. Configure Applications**_
 
+**Environment variables of kubernetes**
+Env
+pod-definition.yaml
+```
+apiVersion: v1
+kind: Pod
+metadata:
+   name: simple-webapp-color
+spec:
+   containers:
+   -name: simple-webapp-color
+    image: simple-webapp-color
+    ports:
+      - containerPort: 8080
+    env:
+      -name: APP_COLOR
+       value: pink
+```
+ConfigMap (How to create config map ??):
+APP_COLOR: blue
+APP_MODE: prod
+```
+    env:
+      -name: APP_COLOR
+       value: pink
+```
+```
+   envFrom:
+   -configMapRef:
+        name: app-config
+```
+
+config-map.yaml
+```
+apiVersion: v1
+kind: ConfigMap
+metadata:
+   name: app-config
+data:
+   APP_COLOR: blue
+   APP_MODE: prod
+```
+
+Secrets (Secrets are not encrypted. Only encoded)
+```
+apiVersion: v1
+kind: Secret
+metadata:
+   name: app-secret
+data:
+   DB_Host: mysql
+   DB_User: root
+   DB_Password: passwrd
+```
+Base 64: echo -n 'mysql' | base64
+
+```
+   DB_Host: bXlzcWw=
+   DB_User: root
+   DB_Password: passwrd
+```
+Base 64: echo -n 'mysql' | base64 --decode
+
+Pod yaml will inject the secret config:
+```
+  envFrom:
+    - secretRef:
+        name: app-secret
+```
+
+What is the volumes ?? config secret with volume
+
 3. Scale Applications
 4. Self-Healing Application
+
+## Security
+
 
 -------------------------------------------------------
 Kube Controller Manager - kubectl get pod -n kube-system
