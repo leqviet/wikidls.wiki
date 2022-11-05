@@ -31,6 +31,9 @@ https://www.code4projects.net/kubernetes-services-cluster-ip-vs-nodeport-vs-load
 - Loadbalancer
 ( what ingress --> nodeport has ingress file??)
 
+Namespace
+
+
 ## Logging Monitoring
 1. Monitor Cluster Components
 2. Application Logs
