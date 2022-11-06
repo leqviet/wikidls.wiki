@@ -187,7 +187,33 @@ How to configure them?
 How to view them?
 How to troubleshoot issues related to Certificates?
 
+
 ## Networking
+https://github.com/kodekloudhub/certified-kubernetes-administrator-course/blob/master/docs/09-Networking/02-Pre-requisite-Switching-Routing-Gateways.md
+https://github.com/kodekloudhub/certified-kubernetes-administrator-course/blob/master/docs/09-Networking/03-Pre-requisite-DNS.md
+ip link
+ip addr
+ip addr add 192.168.1.10/24 dev eth0
+ip route
+ip route add 192.168.1.0/24 via 192.168.2.1
+cat /proc/sys/net/ipv4/ip_forward
+
+**DNS**
+DNS
+host file
+CName 
+Linux bridge ?? (what?)
+Linux namespace
+Linux network
+
+https://github.com/kubernetes/dns/blob/master/docs/specification.md
+
+https://coredns.io/plugins/kubernetes/
+
+`nslookup www.google.com`
+`dig www.google.com`
+
+
 
 -------------------------------------------------------
 Kube Controller Manager - kubectl get pod -n kube-system
