@@ -1,0 +1,1 @@
+https://medium.com/@ameersami/set-up-an-integration-deployment-pipeline-using-jenkins-portainer-traefik-docker-66c5f3d1130a
